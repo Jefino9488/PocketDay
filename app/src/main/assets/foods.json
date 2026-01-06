@@ -1,0 +1,21 @@
+{
+  "foods": [
+    {"id": "f1", "name": "Idli (2 pcs)", "avgCost": 30, "type": "BREAKFAST", "tags": ["vegetarian", "light"]},
+    {"id": "f2", "name": "Masala Dosa", "avgCost": 50, "type": "BREAKFAST", "tags": ["vegetarian"]},
+    {"id": "f3", "name": "Poori Masala", "avgCost": 45, "type": "BREAKFAST", "tags": ["vegetarian", "oily"]},
+    {"id": "f4", "name": "Pongal", "avgCost": 40, "type": "BREAKFAST", "tags": ["vegetarian", "heavy"]},
+    {"id": "f5", "name": "Vada (1 pc)", "avgCost": 15, "type": "BREAKFAST", "tags": ["vegetarian", "oily"]},
+    {"id": "f6", "name": "Veg Meals (Thali)", "avgCost": 70, "type": "LUNCH", "tags": ["vegetarian", "filling"]},
+    {"id": "f7", "name": "Chicken Biryani", "avgCost": 120, "type": "LUNCH", "tags": ["non-vegetarian", "heavy"]},
+    {"id": "f8", "name": "Curd Rice", "avgCost": 40, "type": "LUNCH", "tags": ["vegetarian", "light"]},
+    {"id": "f9", "name": "Egg Fried Rice", "avgCost": 60, "type": "LUNCH", "tags": ["non-vegetarian"]},
+    {"id": "f10", "name": "Chapati (2) + Kurma", "avgCost": 50, "type": "LUNCH", "tags": ["vegetarian"]},
+    {"id": "f11", "name": "Samosa", "avgCost": 15, "type": "SNACKS", "tags": ["vegetarian", "oily"]},
+    {"id": "f12", "name": "Tea / Coffee", "avgCost": 15, "type": "SNACKS", "tags": ["beverage"]},
+    {"id": "f13", "name": "Puffs (Veg)", "avgCost": 20, "type": "SNACKS", "tags": ["vegetarian"]},
+    {"id": "f14", "name": "Puffs (Egg)", "avgCost": 25, "type": "SNACKS", "tags": ["non-vegetarian"]},
+    {"id": "f15", "name": "Bajji (2 pcs)", "avgCost": 20, "type": "SNACKS", "tags": ["vegetarian", "oily"]},
+    {"id": "f16", "name": "Bread Omelette", "avgCost": 35, "type": "SNACKS", "tags": ["non-vegetarian"]},
+    {"id": "f17", "name": "Parotta (2) + Salna", "avgCost": 40, "type": "LUNCH", "tags": ["vegetarian", "heavy"]}
+  ]
+}
